@@ -1,0 +1,2 @@
+## Terminal-Graphics-Engine (RustTGE)
+RustTGE is a pretty minor project, but in short, in turns a pixel-array into fairly decent RGB graphics on the terminal. It uses the `▄` ascii character to print colors, by setting the background and foreground colors via ANSI codes (an ANSI supporting terminal is necessary). The entire project is just 50 lines (as of writing), so I doubt much other documentation is necessary.
